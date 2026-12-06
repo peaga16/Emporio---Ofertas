@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cadastrar produto | Empório SR Lulu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="/" class="botao-voltar-vitrine">Voltar para a vitrine</a>
+    <h1>Cadastrar produto</h1>
+    <form action="/produtos" method="post">
+        <p><label>Nome <input name="nome" required></label></p>
+        <p><label>Preço em reais <input name="preco" type="number" min="0" step="0.01" required></label></p>
+        <p><label>Caminho da imagem <input name="img" placeholder="coloque o link ou o caminho da imagem" required></label></p>
+        <p><label>Estoque <input name="estoque" type="number" min="0" step="1" required></label></p>
+        <button>Cadastrar produto</button>
+    </form>
+</body>
+</html>

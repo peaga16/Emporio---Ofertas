@@ -28,6 +28,7 @@ function criarCardProduto(produto) {
 
     const preco = document.createElement('p');
     preco.textContent = `R$ ${produto.preco.toFixed(2)}`;
+    preco.className = 'preco';
 
     const estoque = document.createElement('p');
     estoque.textContent = `Estoque: ${produto.estoque}`;
